@@ -18,6 +18,7 @@ public class MainApp {
             System.out.println("3.Delete");
             System.out.println("4.Show");
             System.out.println("5.Exit");
+            System.out.println("======");            
             System.out.print("Choose: ");
 
             int choice = sc.nextInt();
